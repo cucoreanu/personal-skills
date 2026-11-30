@@ -95,6 +95,18 @@ npx skills add cucoreanu/personal-skills --skill fresh-branch
 - Script: `scripts/fresh-branch.sh` — detect the default branch, fast-forward it, create the named branch
 - Agent: chooses the branch name, checks the result, and reports what must change when the script does not succeed
 
+### reading-browser-pages
+
+Read and explore web pages through the user's running Ardia browser with the `ardia` CLI, reusing their logged-in session. Use when a URL is behind SSO or a login wall, when WebFetch returns only a page title or empty shell because the site is client-rendered, or when the user mentions Magnetic, Confluence, Jira, or another internal Cisco site. Also use when the user asks the agent to look at, read, open, or explore a page in their browser.
+
+```bash
+npx skills add cucoreanu/personal-skills --skill reading-browser-pages
+```
+
+- Path: [`skills/reading-browser-pages/`](./skills/reading-browser-pages/)
+- Compatibility: Ardia running with "Let the ardia command control Ardia" enabled
+- Commands: `ardia browse read` (background tabs, closed after), `ardia tabs`, `ardia browse here --read`, `links`, `screenshot`
+
 ### install-local-skill
 
 Agent-only. After the user asks to create a PR for a new or updated skill under skills/ (never this skill), check project install vs source with scripts/diff-install.mjs; if missing or stale, ask to install locally via relative symlinks. Use when authoring or changing skills in this repo, opening a skill PR, or finishing skill work.
