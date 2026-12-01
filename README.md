@@ -107,6 +107,19 @@ npx skills add cucoreanu/personal-skills --skill reading-browser-pages
 - Compatibility: Ardia running with "Let the ardia command control Ardia" enabled
 - Commands: `ardia browse read` (background tabs, closed after), `ardia tabs`, `ardia browse here --read`, `links`, `screenshot`
 
+### sync-money-manager
+
+Reconcile MAIB card statements with the Realbyte Money Manager app on the user's phone and add missing entries only after approval. Use when the user wants to sync, compare, or import extrase de cont, MAIB PDFs, or card statements into Money Manager or the phone expense app.
+
+```bash
+npx skills add cucoreanu/personal-skills --skill sync-money-manager
+```
+
+- Path: [`skills/sync-money-manager/`](./skills/sync-money-manager/)
+- Inputs each run: statement PDFs, the app URL, and the password. The URL and password are not stored.
+- Script: `scripts/parse_maib.py` reconciles each statement against its own totals before any diff
+- Writes to the app only after the user approves the proposed rows
+
 ### install-local-skill
 
 Agent-only. After the user asks to create a PR for a new or updated skill under skills/ (never this skill), check project install vs source with scripts/diff-install.mjs; if missing or stale, ask to install locally via relative symlinks. Use when authoring or changing skills in this repo, opening a skill PR, or finishing skill work.
