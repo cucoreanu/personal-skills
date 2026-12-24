@@ -78,3 +78,34 @@ Feedback:
 - Why it matters: the point is the cause (the same comment, twice). Without a clear subject, the explanation sounds like a shrug.
 - Pattern: Who did what → what they repeated → what that caused.
 - Risk: keep the swear only if the reaction itself is the point. Otherwise say “told them off” and spend the sentence on the cause. “Overly defensive claim” still needs whose claim, and what it was.
+
+## Example 4
+
+A formal message to an institution, in Romanian. The user doubts one word (“pretenții”). Reply in Romanian.
+
+User wrote:
+
+> Mă numesc [Nume] și nu am nicio pretenție față de primărie în legătură cu sesizarea mea de pe data de 7
+
+Suggested clean version (if they mean they drop the request):
+
+> Bună ziua,
+>
+> În legătură cu sesizarea mea din data de 7 martie, nr. [număr de înregistrare], vă informez că nu am nicio pretenție și nu doresc continuarea demersurilor.
+>
+> Cu respect,
+> [Nume]
+> [telefon]
+
+Alternative (if they mean they are satisfied with how the institution handled it):
+
+> … vă informez că nu am nicio nemulțumire față de modul în care a fost soluționată.
+
+Feedback:
+
+- Answer the doubt first: “pretenții” is correct and common in official wording. The problem is “față de primărie”, which reads as dropping a complaint against the institution itself.
+- “Pe data de 7” has no month. Write the full date and the reference number.
+- “Mă numesc…” repeats the signature. Open with the substance.
+- Main issue: the message can mean two things.
+- Why it matters: the institution acts on the decision. If it is ambiguous, they will call back or do the wrong thing.
+- Pattern: Exact event → clear decision → next step / contact.
